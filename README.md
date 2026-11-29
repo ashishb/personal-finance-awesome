@@ -33,6 +33,7 @@
 
 ### Calculators
 
+* [RetireGrowth Coast FIRE Calculator](https://retiregrowth.com/coast-fire-calculator) - Free interactive Coast FIRE, Lean FIRE, and 401(k) retirement calculators with transparent methodology and inflation assumptions.
 1. [Rent-or-Buy-US](https://mirzaatharbaig.github.io/rent-or-buy-us/) - Monte Carlo rent-vs-buy simulator for U.S. housing markets built on 25 years of FHFA, FRED, and Zillow data. ([Source Code](https://github.com/MirzaAtharBaig/rent-or-buy-us))
 1. [TidyCalcs](https://www.tidycalcs.com) - free calculators for mortgages, loans, debt payoff, and retirement planning
 1. [Counts](https://getcounts.app) - shared envelope budgeting with a free plan, CSV imports, reconciliation, and no bank password required
