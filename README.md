@@ -33,7 +33,6 @@
 
 ### Calculators
 
-* [RetireGrowth Coast FIRE Calculator](https://retiregrowth.com/coast-fire-calculator) - Free interactive Coast FIRE, Lean FIRE, and 401(k) retirement calculators with transparent methodology and inflation assumptions.
 1. [Rent-or-Buy-US](https://mirzaatharbaig.github.io/rent-or-buy-us/) - Monte Carlo rent-vs-buy simulator for U.S. housing markets built on 25 years of FHFA, FRED, and Zillow data. ([Source Code](https://github.com/MirzaAtharBaig/rent-or-buy-us))
 1. [TidyCalcs](https://www.tidycalcs.com) - free calculators for mortgages, loans, debt payoff, and retirement planning
 1. [Counts](https://getcounts.app) - shared envelope budgeting with a free plan, CSV imports, reconciliation, and no bank password required
@@ -49,8 +48,9 @@
 1. [NeedTheseApps](https://needtheseapps.com/) - free calculators for savings growth, how long retirement savings last, debt payoff, budgets, and life expectancy; results explained in plain English, no sign-up
 1. [Coast FIRE Lab](https://coastfirelab.com) - free Coast/Fat FIRE calculator that subtracts the 2026 average retired-worker benefit ($2,084/mo) and prices pre-Medicare health insurance as a separate discounted bridge; formula open source, no sign-up
 1. [FeeSlate](https://feeslate.com/) - free U.S. fee calculators for marketplaces (eBay, Etsy, Amazon FBA, Walmart), reselling, payment processors (Stripe, PayPal, Square, Venmo), freelance platforms, and Copart/IAAI car auctions, with reverse target-payout math and links to official fee schedules; no sign-up
+1. [RetireGrowth Coast FIRE Calculator](https://retiregrowth.com/coast-fire-calculator) - Free interactive Coast FIRE, Lean FIRE, and 401(k) retirement calculators with transparent methodology and inflation assumptions.
+1. [PayCalcUSA](https://paycalcusa.com) — Free paycheck calculator for all 50 US states; see take-home pay after tax, plus salary-to-hourly and overtime converters.
 
-- [PayCalcUSA](https://paycalcusa.com) — Free paycheck calculator for all 50 US states; see take-home pay after tax, plus salary-to-hourly and overtime converters.
 ### Subscription management & Shopping
 
 1. [Just Cancel](https://www.justcancel.io) - Upload a bank statement; AI finds all subscriptions; get cancel links for 450+ services ($5 one-time)
