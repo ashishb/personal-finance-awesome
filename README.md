@@ -121,6 +121,7 @@
 1. [Roth Conversion Calculator](https://runwayretirement.com/tools/roth-conversion-calculator.html) - free, no-signup Roth conversion decision tool: current vs. expected future tax rate, conversion amount, years of tax-free growth, estimated dollar savings (shows when converting loses money too)
 1. [Truthifi](https://truthifi.com) - One verified record of a household's accounts, holdings and fees, reviewed every night and scored, with an MCP server that brings it into your AI assistant
 1. [LevyDay](https://levyday.com/) - free property tax due dates, penalty dates, appeal windows and homestead exemption deadlines for US counties, each with its official source; calendar (.ics) export, no sign-up
+1. [OBBBA Calculators](https://obbbacalculators.com/) - free calculators for the 2025 US tax law's new deductions (no tax on overtime and tips, the $40k SALT cap with MAGI phase-down, senior and car-loan-interest deductions) plus 2027 bracket tables; machine-readable dataset at [obbba-tax-data](https://github.com/archorfight/obbba-tax-data-2026-2027); no sign-up, no ads
 
 ### 401K analyzers
 
