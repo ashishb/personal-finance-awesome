@@ -108,6 +108,7 @@
 1. [Threshold - rent vs. buy calculator](https://threshold-calculator.com/)
 1. [Wheelwise](https://cars.limoja.ai) - free UK used-car price checker: grades every advert A–E against a model trained on 137,552 live listings (published error: RMSLE 0.161), forecasts resale at 24/36/48 months, and compares cash, loan, HP, PCP and lease as one monthly cost; no account required (UK-only)
 1. [RelocateMath](https://relocatemath.com/) - free state-to-state moving calculator: compare take-home pay, taxes, rent, home prices and moving costs between any two US states with 2026 rules and official data; no sign-up
+1. [GS Pay Tables](https://gspaytables.com/) - 2026 U.S. federal GS pay for all 58 locality areas, ranked by what each salary buys using BEA regional price parities; independent, not affiliated with OPM; no sign-up
 
 ## Taxes and retirement withdrawals
 
