@@ -50,6 +50,7 @@
 1. [FeeSlate](https://feeslate.com/) - free U.S. fee calculators for marketplaces (eBay, Etsy, Amazon FBA, Walmart), reselling, payment processors (Stripe, PayPal, Square, Venmo), freelance platforms, and Copart/IAAI car auctions, with reverse target-payout math and links to official fee schedules; no sign-up
 1. [RetireGrowth Coast FIRE Calculator](https://retiregrowth.com/coast-fire-calculator) - Free interactive Coast FIRE, Lean FIRE, and 401(k) retirement calculators with transparent methodology and inflation assumptions.
 1. [PayCalcUSA](https://paycalcusa.com) — Free paycheck calculator for all 50 US states; see take-home pay after tax, plus salary-to-hourly and overtime converters.
+1. [Abacvia](https://abacvia.com) - 29 free personal finance calculators (budgeting, debt payoff, snowball vs. avalanche, cash advance cost, compound interest, FIRE, LP optimizers, and tax-aware portfolio rebalancing), plus a local-first expense tracker and editable XLSX templates; every tool shows its formula, worked example, and official sources, no sign-up
 
 ### Subscription management & Shopping
 
@@ -122,6 +123,7 @@
 1. [Truthifi](https://truthifi.com) - One verified record of a household's accounts, holdings and fees, reviewed every night and scored, with an MCP server that brings it into your AI assistant
 1. [LevyDay](https://levyday.com/) - free property tax due dates, penalty dates, appeal windows and homestead exemption deadlines for US counties, each with its official source; calendar (.ics) export, no sign-up
 1. [OBBBA Calculators](https://obbbacalculators.com/) - free calculators for the 2025 US tax law's new deductions (no tax on overtime and tips, the $40k SALT cap with MAGI phase-down, senior and car-loan-interest deductions) plus 2027 bracket tables; machine-readable dataset at [obbba-tax-data](https://github.com/archorfight/obbba-tax-data-2026-2027); no sign-up, no ads
+1. [CostSegSheet](https://costseg.hanzilla.co) - free browser-local IRS cost segregation, MACRS Pub. 946 depreciation, and Form 3115 §481(a) catch-up calculator ([source code](https://github.com/hanzili/irs-cost-segregation-macrs-form3115-cli)); runs locally in the browser, no sign-up
 
 ### 401K analyzers
 
