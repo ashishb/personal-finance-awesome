@@ -31,6 +31,7 @@
 1. [Kivana](https://github.com/kivana-software/Kivana) - offline-first, open-source personal finance app
 1. [BankBridge](https://bankbridge.money/?ref=personal-finance-awesome) - read-only access to your US bank, credit card, and investment accounts from Claude, Cursor, and other AI assistants that support MCP, to ask about spending, subscriptions, and cash flow; paid, $5/mo per connected bank
 1. [CofreAdmin Wallet](https://github.com/cofreadminwallet/app) - open-source, self-custodial USDC personal finance PWA on Base with gamified UI, segregated vaults.
+1. [TallyCrisp](https://tallycrisp.com) - offline-first multi-ledger bookkeeping PWA (IndexedDB, bank CSV import, live-formula Excel exports, free business calculators/invoice generator) with optional OAuth 2.1 MCP voice logging for ChatGPT & Claude; 15-day zero-signup trial, $39 one-time buyout
 
 ### Calculators
 
@@ -125,6 +126,7 @@
 1. [LevyDay](https://levyday.com/) - free property tax due dates, penalty dates, appeal windows and homestead exemption deadlines for US counties, each with its official source; calendar (.ics) export, no sign-up
 1. [OBBBA Calculators](https://obbbacalculators.com/) - free calculators for the 2025 US tax law's new deductions (no tax on overtime and tips, the $40k SALT cap with MAGI phase-down, senior and car-loan-interest deductions) plus 2027 bracket tables; machine-readable dataset at [obbba-tax-data](https://github.com/archorfight/obbba-tax-data-2026-2027); no sign-up, no ads
 1. [CostSegSheet](https://costseg.hanzilla.co) - free browser-local IRS cost segregation, MACRS Pub. 946 depreciation, and Form 3115 §481(a) catch-up calculator ([source code](https://github.com/hanzili/irs-cost-segregation-macrs-form3115-cli)); runs locally in the browser, no sign-up
+1. [EstimatedTax.com calculators](https://estimatedtax.com/calculators) - free US calculators for quarterly estimated tax: the safe harbor payment, the Form 2210 underpayment penalty, 1099 and self-employment tax, RSU and RMD tax; no sign-up
 
 ### 401K analyzers
 
@@ -140,4 +142,7 @@
 1. [Belastingcalculator](https://cerberostech.github.io/belastingcalculator/) - free **Netherlands** income tax calculator (employees, zzp/self-employed, box 3, 30% ruling) in Dutch and English; no sign-up
 1. [Ontario Mortgage Calculator](https://jenny.mortgage/mortgage-calculator-ontario/) - free **Canada** (Ontario) mortgage payment calculator with Canadian semi-annual compounding: monthly, biweekly or accelerated payments, CMHC insurance estimate, total interest and a full amortization schedule; no sign-up or email
 1. [Canada Tax Planner](https://canadataxplanner.com) - free income tax calculator for **Canada**: federal and provincial tax for all 13 provinces and territories (2026 rates), take-home pay, RRSP/TFSA/FHSA planning and guides for newcomers; English and French
+1. [Moedux](https://www.moedux.com/?utm_source=github&utm_medium=directory&utm_campaign=personal-finance-awesome) - personal finance app from **Brazil** (pt-BR)
+1. [Cálculo de Finiquito](https://calculodefiniquito.com.mx/) - Free severance & finiquito calculator for **Mexico** (LFT 2026): aguinaldo, vacaciones, prima de antigüedad, indemnización and ISR with the official 2026 tables; no sign-up: turns transactions, bills and spending estimates into a readable diagnosis and a next action; 14-day trial without a card, free calculators and an OpenAPI 3.1 contract
 1. [Moedux](https://www.moedux.com/?utm_source=github&utm_medium=directory&utm_campaign=personal-finance-awesome) - personal finance app from **Brazil** (pt-BR): turns transactions, bills and spending estimates into a readable diagnosis and a next action; 14-day trial without a card, free calculators and an OpenAPI 3.1 contract
+1. [Simulateur micro-entrepreneur](https://atelier10e.github.io/agents-web/agent-b/simulateur/) - free 2026 URSSAF simulator for **France** (in French): how much to set aside for social contributions, versement liberatoire and ACRE, plus a VAT threshold projection for micro-entrepreneurs; no sign-up
