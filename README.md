@@ -31,6 +31,7 @@
 1. [Kivana](https://github.com/kivana-software/Kivana) - offline-first, open-source personal finance app
 1. [BankBridge](https://bankbridge.money/?ref=personal-finance-awesome) - read-only access to your US bank, credit card, and investment accounts from Claude, Cursor, and other AI assistants that support MCP, to ask about spending, subscriptions, and cash flow; paid, $5/mo per connected bank
 1. [TallyCrisp](https://tallycrisp.com) - offline-first multi-ledger bookkeeping PWA (IndexedDB, bank CSV import, live-formula Excel exports, free business calculators/invoice generator) with optional OAuth 2.1 MCP voice logging for ChatGPT & Claude; 15-day zero-signup trial, $39 one-time buyout
+1. [Borderless Budget](https://borderlessbudget.com) - budgeting for money in more than one currency: connects banks in the US, Canada, the UK and the EU and shows every amount in your home currency; paid, $14.99/mo or $109/yr after a 30-day trial
 
 ### Calculators
 
@@ -46,6 +47,7 @@
 1. [2027 COLA Calculator](https://colacalculator2027.com/va-cola-2027-calculator/) - free 2027 COLA / VA disability rates calculator (official 3.6% COLA); also covers Social Security, FERS, and SSI; no sign-up
 1. [Lamuko](https://lamuko.com/) - free US mortgage calculators (PITI with taxes and PMI, extra payments, biweekly, recast, refinance break-even), each with its formula and a full amortization schedule; no sign-up
 1. [Finance Calc Kit](https://financecalckit.com) - free finance calculators for mortgages, loans, tax, retirement, and investing (697 tools across 19 categories); every result shows its formula and the numbers never leave the browser, no sign-up
+1. [FBAR calculator](https://borderlessbudget.com/tools/fbar-calculator) - each foreign account's highest balance of the year in US dollars at the Treasury's year-end rate; free, no sign-up
 1. [NeedTheseApps](https://needtheseapps.com/) - free calculators for savings growth, how long retirement savings last, debt payoff, budgets, and life expectancy; results explained in plain English, no sign-up
 1. [Coast FIRE Lab](https://coastfirelab.com) - free Coast/Fat FIRE calculator that subtracts the 2026 average retired-worker benefit ($2,084/mo) and prices pre-Medicare health insurance as a separate discounted bridge; formula open source, no sign-up
 1. [FeeSlate](https://feeslate.com/) - free U.S. fee calculators for marketplaces (eBay, Etsy, Amazon FBA, Walmart), reselling, payment processors (Stripe, PayPal, Square, Venmo), freelance platforms, and Copart/IAAI car auctions, with reverse target-payout math and links to official fee schedules; no sign-up
