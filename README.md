@@ -52,6 +52,7 @@
 1. [RetireGrowth Coast FIRE Calculator](https://retiregrowth.com/coast-fire-calculator) - Free interactive Coast FIRE, Lean FIRE, and 401(k) retirement calculators with transparent methodology and inflation assumptions.
 1. [PayCalcUSA](https://paycalcusa.com) — Free paycheck calculator for all 50 US states; see take-home pay after tax, plus salary-to-hourly and overtime converters.
 1. [Abacvia](https://abacvia.com) - 29 free personal finance calculators (budgeting, debt payoff, snowball vs. avalanche, cash advance cost, compound interest, FIRE, LP optimizers, and tax-aware portfolio rebalancing), plus a local-first expense tracker and editable XLSX templates; every tool shows its formula, worked example, and official sources, no sign-up
+1. [The SaverDaily Savings Desk](https://thesaverdaily.com/savings-desk.html) - 47 free US calculators and a 35-date benefit and refund deadline list (LIHEAP crisis limits by state, SNAP, ACA subsidy cliff, Medicare Part D, FSA, RMD); every result names the official document behind its numbers and the date the sources were read, no sign-up
 
 ### Subscription management & Shopping
 
