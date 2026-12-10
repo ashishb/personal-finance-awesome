@@ -112,6 +112,8 @@
 1. [Threshold - rent vs. buy calculator](https://threshold-calculator.com/)
 1. [Wheelwise](https://cars.limoja.ai) - free UK used-car price checker: grades every advert A–E against a model trained on 137,552 live listings (published error: RMSLE 0.161), forecasts resale at 24/36/48 months, and compares cash, loan, HP, PCP and lease as one monthly cost; no account required (UK-only)
 1. [RelocateMath](https://relocatemath.com/) - free state-to-state moving calculator: compare take-home pay, taxes, rent, home prices and moving costs between any two US states with 2026 rules and official data; no sign-up
+1. [XYUtil Where Can I Retire Map](https://www.xyutil.com/where-to-retire/en/) - Interactive 60-country retirement and Expat FIRE map comparing cost of living, inflation-adjusted real returns, adjustable expat buffer, and future pension runway; runs entirely in the browser, free, no sign-up
+
 
 ## Taxes and retirement withdrawals
 
