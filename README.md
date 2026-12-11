@@ -53,7 +53,7 @@
 1. [PayCalcUSA](https://paycalcusa.com) — Free paycheck calculator for all 50 US states; see take-home pay after tax, plus salary-to-hourly and overtime converters.
 1. [Abacvia](https://abacvia.com) - 29 free personal finance calculators (budgeting, debt payoff, snowball vs. avalanche, cash advance cost, compound interest, FIRE, LP optimizers, and tax-aware portfolio rebalancing), plus a local-first expense tracker and editable XLSX templates; every tool shows its formula, worked example, and official sources, no sign-up
 1. [RetireStudio](https://retirestudio.app) - interactive retirement and FIRE simulator with Monte Carlo and historical crash stress testing, multi-country tax and geo-arbitrage modeling across 78 countries, portfolio risk analytics (VaR, Beta, correlation), and optional broker/crypto sync alongside manual entry
-
+1. [Paycheck Brief](https://paycheckbrief.github.io/) - free take-home pay and tax calculators for the US (all 50 states and DC) and 17 European countries, each page naming its formula and the official source behind every rate; no sign-up
 ### Subscription management & Shopping
 
 1. [Just Cancel](https://www.justcancel.io) - Upload a bank statement; AI finds all subscriptions; get cancel links for 450+ services ($5 one-time)
