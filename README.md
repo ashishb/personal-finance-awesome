@@ -39,6 +39,7 @@
 1. [SeeFund](https://seefund.app/?ref=awesome-personal-finance) - free fund and ETF backtest and drawdown analysis: total and annualised return, Sharpe, the deepest drawdown with its dates, and every calendar year, net of fees; no sign-up
 1. [The Calculator World](https://thecalculatorworld.com) - free calculators for **India** - EMI, SIP, compound interest, mortgage, GST and unit conversions; no sign-up
 1. [StockAvg](https://stockavg.com/) - free stock average cost and cost basis calculators (average down, DCA, DRIP, splits, position size, market cap, options at expiration); no sign-up, and the rounding rule is published
+1. [SmartBizCalc](https://www.smartbizcalc.com) - free collection of 800+ small-business financial calculators — self-employment tax, quarterly estimated tax, 1099 vs W-2, payroll tax, break-even analysis, profit margins, startup costs, and contractor pricing; no sign-up required
 
 ### Subscription management
 
