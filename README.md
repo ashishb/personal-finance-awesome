@@ -128,6 +128,7 @@
 1. [OBBBA Calculators](https://obbbacalculators.com/) - free calculators for the 2025 US tax law's new deductions (no tax on overtime and tips, the $40k SALT cap with MAGI phase-down, senior and car-loan-interest deductions) plus 2027 bracket tables; machine-readable dataset at [obbba-tax-data](https://github.com/archorfight/obbba-tax-data-2026-2027); no sign-up, no ads
 1. [CostSegSheet](https://costseg.hanzilla.co) - free browser-local IRS cost segregation, MACRS Pub. 946 depreciation, and Form 3115 §481(a) catch-up calculator ([source code](https://github.com/hanzili/irs-cost-segregation-macrs-form3115-cli)); runs locally in the browser, no sign-up
 1. [EstimatedTax.com calculators](https://estimatedtax.com/calculators) - free US calculators for quarterly estimated tax: the safe harbor payment, the Form 2210 underpayment penalty, 1099 and self-employment tax, RSU and RMD tax; no sign-up
+1. [HSA Shoebox Calculator](https://snaphsa.app/calculators/hsa-shoebox-calculator/) - free calculator for how much more an HSA grows if you pay medical bills out of pocket, stay invested and reimburse yourself tax-free years later from saved receipts, compared with a taxable account; open HSA/FSA eligibility dataset at [hsa-eligibility-data](https://github.com/snaphsa-eng/hsa-eligibility-data) (CC BY 4.0); no sign-up
 
 ### 401K analyzers
 
