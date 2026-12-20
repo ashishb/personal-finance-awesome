@@ -53,6 +53,7 @@
 1. [PayCalcUSA](https://paycalcusa.com) — Free paycheck calculator for all 50 US states; see take-home pay after tax, plus salary-to-hourly and overtime converters.
 1. [Abacvia](https://abacvia.com) - 29 free personal finance calculators (budgeting, debt payoff, snowball vs. avalanche, cash advance cost, compound interest, FIRE, LP optimizers, and tax-aware portfolio rebalancing), plus a local-first expense tracker and editable XLSX templates; every tool shows its formula, worked example, and official sources, no sign-up
 1. [RetireStudio](https://retirestudio.app) - interactive retirement and FIRE simulator with Monte Carlo and historical crash stress testing, multi-country tax and geo-arbitrage modeling across 78 countries, portfolio risk analytics (VaR, Beta, correlation), and optional broker/crypto sync alongside manual entry
+1. [Sell or Rent Out Your Gaming PC?](https://vexioagency.github.io/pc-hosting-costs/sell-or-rent/) - Free browser calculator comparing selling a spare gaming PC today with renting it for a trial and selling it later. Includes resale value, trial costs, electricity and paid hours to break even. No sign-up.
 
 ### Subscription management & Shopping
 
