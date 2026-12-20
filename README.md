@@ -128,6 +128,7 @@
 1. [OBBBA Calculators](https://obbbacalculators.com/) - free calculators for the 2025 US tax law's new deductions (no tax on overtime and tips, the $40k SALT cap with MAGI phase-down, senior and car-loan-interest deductions) plus 2027 bracket tables; machine-readable dataset at [obbba-tax-data](https://github.com/archorfight/obbba-tax-data-2026-2027); no sign-up, no ads
 1. [CostSegSheet](https://costseg.hanzilla.co) - free browser-local IRS cost segregation, MACRS Pub. 946 depreciation, and Form 3115 §481(a) catch-up calculator ([source code](https://github.com/hanzili/irs-cost-segregation-macrs-form3115-cli)); runs locally in the browser, no sign-up
 1. [EstimatedTax.com calculators](https://estimatedtax.com/calculators) - free US calculators for quarterly estimated tax: the safe harbor payment, the Form 2210 underpayment penalty, 1099 and self-employment tax, RSU and RMD tax; no sign-up
+1. [KoraKit Airbnb STR Tax & Depreciation Calculator](https://lewis4800.github.io/feedgrid-mvp/airbnb-str-tax-depreciation-calculator.html) - free 2026 Airbnb/VRBO tax calculator: compares 27.5-year depreciation with cost segregation (100% bonus), then estimates Schedule E income or loss, year-1 tax saving and net cash flow; no sign-up
 
 ### 401K analyzers
 
