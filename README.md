@@ -52,6 +52,7 @@
 1. [RetireGrowth Coast FIRE Calculator](https://retiregrowth.com/coast-fire-calculator) - Free interactive Coast FIRE, Lean FIRE, and 401(k) retirement calculators with transparent methodology and inflation assumptions.
 1. [PayCalcUSA](https://paycalcusa.com) — Free paycheck calculator for all 50 US states; see take-home pay after tax, plus salary-to-hourly and overtime converters.
 1. [Abacvia](https://abacvia.com) - 29 free personal finance calculators (budgeting, debt payoff, snowball vs. avalanche, cash advance cost, compound interest, FIRE, LP optimizers, and tax-aware portfolio rebalancing), plus a local-first expense tracker and editable XLSX templates; every tool shows its formula, worked example, and official sources, no sign-up
+1. [RetireStudio](https://retirestudio.app) - interactive retirement and FIRE simulator with Monte Carlo and historical crash stress testing, multi-country tax and geo-arbitrage modeling across 78 countries, portfolio risk analytics (VaR, Beta, correlation), and optional broker/crypto sync alongside manual entry
 
 ### Subscription management & Shopping
 
@@ -59,6 +60,7 @@
 1. [SubTrack](https://subtrack.makbar.dev) - Local-first browser extension to track subscriptions and get renewal reminders, no bank linking required.
 1. [truediscount]([https://emirmrkaljevic.github.io/truediscount/](https://github.com/emirmrkaljevic/truediscount/)) - free Firefox add-on and userscript that checks **European Union (EU)** shop discounts against the disclosed 30-day lowest price.
    Prices stay in the browser, no sign-up
+1. [Sub-Bleed Scanner](https://zerobox.fastmesh.dev/app/sub-bleed-killer) - 100% browser-local zero-upload bank CSV scanner detecting recurring subscriptions and silent price hikes, with free MIT CLI ([Source](https://github.com/pjrpjr/sub-bleed-scanner-cli)) and optional $9 statutory cancellation letter kit.
 
 ### Portfolio tracking
 
@@ -145,4 +147,5 @@
 1. [Cálculo de Finiquito](https://calculodefiniquito.com.mx/) - Free severance & finiquito calculator for **Mexico** (LFT 2026): aguinaldo, vacaciones, prima de antigüedad, indemnización and ISR with the official 2026 tables; no sign-up: turns transactions, bills and spending estimates into a readable diagnosis and a next action; 14-day trial without a card, free calculators and an OpenAPI 3.1 contract
 1. [Moedux](https://www.moedux.com/?utm_source=github&utm_medium=directory&utm_campaign=personal-finance-awesome) - personal finance app from **Brazil** (pt-BR): turns transactions, bills and spending estimates into a readable diagnosis and a next action; 14-day trial without a card, free calculators and an OpenAPI 3.1 contract
 1. [Simulateur micro-entrepreneur](https://atelier10e.github.io/agents-web/agent-b/simulateur/) - free 2026 URSSAF simulator for **France** (in French): how much to set aside for social contributions, versement liberatoire and ACRE, plus a VAT threshold projection for micro-entrepreneurs; no sign-up
+1. [setsuzei](https://ozko00.github.io/setsuzei/en/) - free year-end tax savings calculator for **Japan** (English and Japanese) for freelancers and employees with side income: estimates how much furusato nozei, iDeCo, Small Business Mutual Aid and the blue-return deduction can still cut income tax and resident tax for tax year 2026; runs in the browser, no sign-up; open source (MIT)
 1. [TaxCliff Desk](https://taxcliff.windseed.app/) - free 2026/27 **UK** £100k tax trap calculator (England/Wales/NI 60%-62% and Scotland 67.5%-69.5% Personal Allowance taper, Tax-Free Childcare & 30 Funded Hours cliff, HIBC, and pension salary sacrifice); machine-readable 2026/27 tax bands JSON at [open-2026-personal-finance-and-tax-datasets](https://github.com/WooodHead/open-2026-personal-finance-and-tax-datasets); runs locally in the browser, no sign-up
