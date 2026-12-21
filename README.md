@@ -31,6 +31,7 @@
 1. [Kivana](https://github.com/kivana-software/Kivana) - offline-first, open-source personal finance app
 1. [BankBridge](https://bankbridge.money/?ref=personal-finance-awesome) - read-only access to your US bank, credit card, and investment accounts from Claude, Cursor, and other AI assistants that support MCP, to ask about spending, subscriptions, and cash flow; paid, $5/mo per connected bank
 1. [TallyCrisp](https://tallycrisp.com) - offline-first multi-ledger bookkeeping PWA (IndexedDB, bank CSV import, live-formula Excel exports, free business calculators/invoice generator) with optional OAuth 2.1 MCP voice logging for ChatGPT & Claude; 15-day zero-signup trial, $39 one-time buyout
+1. [StatementCSV](https://statementcsv.edgesites.workers.dev) - 100% browser-local bank statement PDF to Excel (.xlsx), QuickBooks Online & Xero CSV converter with automatic balance tie-out (Chase, BofA, Wells Fargo, Amex, Citi, Capital One); 0 bytes uploaded, first 15 rows free, optional $9.90 one-time buyout
 
 ### Calculators
 
@@ -43,6 +44,8 @@
 1. [StockAvg](https://stockavg.com/) - free stock average cost and cost basis calculators (average down, DCA, DRIP, splits, position size, market cap, options at expiration); no sign-up, and the rounding rule is published
 1. [SmartBizCalc](https://smartbizcalc.com) - Free small business financial calculators covering self-employment tax, payroll taxes, contractor pricing, 1099 vs W-2 comparison, S-corp savings, break-even analysis, startup costs, and 600+ more; no sign-up required
 1. [Investment Visual](https://www.investmentvisual.com) - Free tools for backtesting multi-asset portfolios, researching companies and funds, and planning retirement. Includes full daily price history, portfolio optimization, and Monte Carlo simulations; no sign-up required
+1. [Schedule1A.org](https://schedule1a.org) - free 2026-2028 IRS Schedule 1-A No Tax on Overtime, Tips, Senior & Auto Loan deduction calculator with W-2 Box 12 Code TT lookup; no sign-up required
+1. [1099DACalc](https://1099dacalc.edgesites.workers.dev) - free browser-local IRS Form 1099-DA missing cost basis & Form 8949 Box H/K CSV reconciler for Coinbase, Kraken & Robinhood; 0 bytes uploaded, no sign-up required
 1. [2027 COLA Calculator](https://colacalculator2027.com/va-cola-2027-calculator/) - free 2027 COLA / VA disability rates calculator (official 3.6% COLA); also covers Social Security, FERS, and SSI; no sign-up
 1. [Lamuko](https://lamuko.com/) - free US mortgage calculators (PITI with taxes and PMI, extra payments, biweekly, recast, refinance break-even), each with its formula and a full amortization schedule; no sign-up
 1. [Finance Calc Kit](https://financecalckit.com) - free finance calculators for mortgages, loans, tax, retirement, and investing (697 tools across 19 categories); every result shows its formula and the numbers never leave the browser, no sign-up
