@@ -71,6 +71,7 @@
 1. [PortfolioTracker24](https://portfoliotracker24.com) - free stock and ETF portfolio tracker with no account or broker connection; trades stay in your browser, prices are entered manually, backups are Excel files, and returns are compared against the S&P 500 and Bitcoin
 1. [Redstone Markets](https://redstonemarkets.com) - free return and risk analytics for about 2,900 US stocks and 1,200 ETFs, with portfolio backtests; no account needed to browse
 1. [AlphaSift](https://alphasift.zhulinsen.tech/) - open-source quantitative equity screener and public T+5/T+10/T+20 forward return tracking dashboard with zero-lookahead pattern validation ([source code](https://github.com/ZhuLinsen/alphasift)); no sign-up required
+1. [Unhidea](https://unhidea.com/en/) - independent institutional research commentary, multi-bank briefings, and free public market desks (market flash, macro & US earnings calendars, U.S. Congress trades, SPX options risk, Fed Hawk-Dove index), plus a read-only [MCP server](https://unhidea.com/en/mcp)
 1. ~~[SigFig](https://www.sigfig.com)~~
 1. ~~[Wikinvest](https://www.wikinvest.com)~~
 
