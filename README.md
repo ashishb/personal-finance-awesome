@@ -61,6 +61,7 @@
 1. [truediscount]([https://emirmrkaljevic.github.io/truediscount/](https://github.com/emirmrkaljevic/truediscount/)) - free Firefox add-on and userscript that checks **European Union (EU)** shop discounts against the disclosed 30-day lowest price.
    Prices stay in the browser, no sign-up
 1. [Sub-Bleed Scanner](https://zerobox.fastmesh.dev/app/sub-bleed-killer) - 100% browser-local zero-upload bank CSV scanner detecting recurring subscriptions and silent price hikes, with free MIT CLI ([Source](https://github.com/pjrpjr/sub-bleed-scanner-cli)) and optional $9 statutory cancellation letter kit.
+1. [YoungerFinance Subscription Prices](https://youngerfinance.com/subscriptions) - current US prices and dated price history for 28 subscriptions (Netflix, Spotify, Costco and more), with the credit cards that give a credit or extra rewards on each; free, no sign-up
 
 ### Portfolio tracking
 
