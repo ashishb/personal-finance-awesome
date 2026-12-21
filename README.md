@@ -83,6 +83,7 @@
 1. [FIREnomics](https://www.firenomics.com) - practical FIRE guides grounded in math: savings rate, index funds, the 4% rule and its failure points, withdrawal strategy
 1. [ZeroToInvest](https://zerotoinvest.com/de/) - Free, ad-free German-language course on investing and stock markets, covering more than 100 lessons plus interactive calculators.
 1. [MoneyNest](https://getmoneynest.com) - personal finance guides and free calculators for budgeting, saving, investing, retirement, debt payoff, and tax; no sign-up
+1. [Elite Protocol](https://eliteprotocol.store) - personal finance guides on net worth, online earning, saving and investing basics, written in plain language
 
 ## Private market investing (only for accredited investors)
 
