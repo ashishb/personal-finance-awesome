@@ -83,6 +83,7 @@
 1. [FIREnomics](https://www.firenomics.com) - practical FIRE guides grounded in math: savings rate, index funds, the 4% rule and its failure points, withdrawal strategy
 1. [ZeroToInvest](https://zerotoinvest.com/de/) - Free, ad-free German-language course on investing and stock markets, covering more than 100 lessons plus interactive calculators.
 1. [MoneyNest](https://getmoneynest.com) - personal finance guides and free calculators for budgeting, saving, investing, retirement, debt payoff, and tax; no sign-up
+1. [Financial literacy quiz](https://cv.cm/en/tests/financial-literacy/) - 12 questions on interest, inflation, risk and diversification, with every answer explained and sources listed; free, nine languages, no sign-up
 
 ## Private market investing (only for accredited investors)
 
