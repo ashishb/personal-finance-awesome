@@ -61,6 +61,7 @@
 1. [truediscount]([https://emirmrkaljevic.github.io/truediscount/](https://github.com/emirmrkaljevic/truediscount/)) - free Firefox add-on and userscript that checks **European Union (EU)** shop discounts against the disclosed 30-day lowest price.
    Prices stay in the browser, no sign-up
 1. [Sub-Bleed Scanner](https://zerobox.fastmesh.dev/app/sub-bleed-killer) - 100% browser-local zero-upload bank CSV scanner detecting recurring subscriptions and silent price hikes, with free MIT CLI ([Source](https://github.com/pjrpjr/sub-bleed-scanner-cli)) and optional $9 statutory cancellation letter kit.
+1. [PriceInfo Wallet](https://priceinfo.eu/wallet) - free Android and iOS app for finding receipts by item or store, tracking spending by category and showing loyalty cards at checkout. No account required.
 
 ### Portfolio tracking
 
