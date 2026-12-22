@@ -11,6 +11,7 @@
 1. [Betterment](https://www.betterment.com) - 0.35% (below $10K) to 0.15% (above $100K)
 1. ~~[Wise Banyan](https://wisebanyan.com/) - no fee~~
 1. ~~[Hedgeable](https://www.hedgeable.com) - claims its [CPPI](http://www.investopedia.com/terms/c/cppi.asp) approach is better than [MPT](http://www.investopedia.com/terms/m/modernportfoliotheory.asp) approach used by other robo-advisors~~
+* [Debt Tracker](https://debttracker.app/) - Free browser-based debt payoff calculator comparing Debt Snowball vs. Debt Avalanche payoff timelines, interest saved, and CSV schedules locally with no account required.
 
 ## Non-robo advisors
 
