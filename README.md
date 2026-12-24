@@ -73,6 +73,7 @@
 1. [AlphaSift](https://alphasift.zhulinsen.tech/) - open-source quantitative equity screener and public T+5/T+10/T+20 forward return tracking dashboard with zero-lookahead pattern validation ([source code](https://github.com/ZhuLinsen/alphasift)); no sign-up required
 1. ~~[SigFig](https://www.sigfig.com)~~
 1. ~~[Wikinvest](https://www.wikinvest.com)~~
+1. [Pulget](https://pulget.com) - expense tracking from PDF or CSV bank statements with no bank login, where every transaction links to its source file; free while in preview
 
 ## Learning
 
