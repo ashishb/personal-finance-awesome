@@ -53,6 +53,7 @@
 1. [PayCalcUSA](https://paycalcusa.com) — Free paycheck calculator for all 50 US states; see take-home pay after tax, plus salary-to-hourly and overtime converters.
 1. [Abacvia](https://abacvia.com) - 29 free personal finance calculators (budgeting, debt payoff, snowball vs. avalanche, cash advance cost, compound interest, FIRE, LP optimizers, and tax-aware portfolio rebalancing), plus a local-first expense tracker and editable XLSX templates; every tool shows its formula, worked example, and official sources, no sign-up
 1. [RetireStudio](https://retirestudio.app) - interactive retirement and FIRE simulator with Monte Carlo and historical crash stress testing, multi-country tax and geo-arbitrage modeling across 78 countries, portfolio risk analytics (VaR, Beta, correlation), and optional broker/crypto sync alongside manual entry
+1. [HighYieldSavingsAccount.co](https://highyieldsavingsaccount.co/) - free comparison of US high-yield savings accounts with APY rates, $0 minimum and joint account filters, FDIC coverage details, an interactive APY compound calculator, bank reviews, and head-to-head comparisons
 
 ### Subscription management & Shopping
 
@@ -150,3 +151,4 @@
 1. [setsuzei](https://ozko00.github.io/setsuzei/en/) - free year-end tax savings calculator for **Japan** (English and Japanese) for freelancers and employees with side income: estimates how much furusato nozei, iDeCo, Small Business Mutual Aid and the blue-return deduction can still cut income tax and resident tax for tax year 2026; runs in the browser, no sign-up; open source (MIT)
 1. [Grana](https://grana.com.vc) - free investment portfolio tracker from **Brazil** (pt-BR), with B3 import and dividend tracking
 1. [Radar do Investidor](https://radardoinvestidor.com.br) - stock, REIT, ETF and crypto data from **Brazil** (pt-BR), with rankings and a dividend calendar
+1. [PayslipMaths](https://payslipmaths.com/) - free 2026/27 **UK** take-home pay calculator: income tax, National Insurance, pension and student loan, with NHS Agenda for Change bands 2-9, teacher and Scotland pay, contractor day rates, bonuses and the £100,000 personal allowance taper, plus **Australia** and **New Zealand** editions; every result shows the full line-by-line breakdown with official HMRC, NHSBSA, Teachers' Pensions, Student Loans Company, ATO and IRD sources, no sign-up
