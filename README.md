@@ -62,6 +62,7 @@
 1. [truediscount]([https://emirmrkaljevic.github.io/truediscount/](https://github.com/emirmrkaljevic/truediscount/)) - free Firefox add-on and userscript that checks **European Union (EU)** shop discounts against the disclosed 30-day lowest price.
    Prices stay in the browser, no sign-up
 1. [Sub-Bleed Scanner](https://zerobox.fastmesh.dev/app/sub-bleed-killer) - 100% browser-local zero-upload bank CSV scanner detecting recurring subscriptions and silent price hikes, with free MIT CLI ([Source](https://github.com/pjrpjr/sub-bleed-scanner-cli)) and optional $9 statutory cancellation letter kit.
+1. [Owed](https://rel8ble.github.io/owed/) - directory of open US class action settlements with who qualifies, listed payout, deadline and the official claim link; the 12 closing soonest and the payout-date guides are free, the full list is $5 one-time, no sign-up
 
 ### Portfolio tracking
 
