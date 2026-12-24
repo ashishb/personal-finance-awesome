@@ -31,6 +31,7 @@
 1. [Kivana](https://github.com/kivana-software/Kivana) - offline-first, open-source personal finance app
 1. [BankBridge](https://bankbridge.money/?ref=personal-finance-awesome) - read-only access to your US bank, credit card, and investment accounts from Claude, Cursor, and other AI assistants that support MCP, to ask about spending, subscriptions, and cash flow; paid, $5/mo per connected bank
 1. [TallyCrisp](https://tallycrisp.com) - offline-first multi-ledger bookkeeping PWA (IndexedDB, bank CSV import, live-formula Excel exports, free business calculators/invoice generator) with optional OAuth 2.1 MCP voice logging for ChatGPT & Claude; 15-day zero-signup trial, $39 one-time buyout
+1. [Pulget](https://pulget.com) - expense tracking from PDF or CSV bank statements with no bank login, where every transaction links to its source file; free while in preview
 
 ### Calculators
 
@@ -73,7 +74,6 @@
 1. [AlphaSift](https://alphasift.zhulinsen.tech/) - open-source quantitative equity screener and public T+5/T+10/T+20 forward return tracking dashboard with zero-lookahead pattern validation ([source code](https://github.com/ZhuLinsen/alphasift)); no sign-up required
 1. ~~[SigFig](https://www.sigfig.com)~~
 1. ~~[Wikinvest](https://www.wikinvest.com)~~
-1. [Pulget](https://pulget.com) - expense tracking from PDF or CSV bank statements with no bank login, where every transaction links to its source file; free while in preview
 
 ## Learning
 
