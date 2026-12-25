@@ -54,6 +54,7 @@
 1. [Abacvia](https://abacvia.com) - 29 free personal finance calculators (budgeting, debt payoff, snowball vs. avalanche, cash advance cost, compound interest, FIRE, LP optimizers, and tax-aware portfolio rebalancing), plus a local-first expense tracker and editable XLSX templates; every tool shows its formula, worked example, and official sources, no sign-up
 1. [RetireStudio](https://retirestudio.app) - interactive retirement and FIRE simulator with Monte Carlo and historical crash stress testing, multi-country tax and geo-arbitrage modeling across 78 countries, portfolio risk analytics (VaR, Beta, correlation), and optional broker/crypto sync alongside manual entry
 1. [HighYieldSavingsAccount.co](https://highyieldsavingsaccount.co/) - free comparison of US high-yield savings accounts with APY rates, $0 minimum and joint account filters, FDIC coverage details, an interactive APY compound calculator, bank reviews, and head-to-head comparisons
+1. [Calculator Express](https://calculator.express/calculators/financial/) - 20 free financial calculators (mortgage with amortization schedule, loan, APR from payments, credit card payoff, savings goal, retirement, inflation, ROI, VAT) plus zakat and Islamic home finance, each showing its formula and a worked example; runs in the browser, no sign-up ([source code](https://github.com/chfaisal009-crypto/calculator-express))
 
 ### Subscription management & Shopping
 
