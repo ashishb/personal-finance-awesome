@@ -26,6 +26,7 @@
 
 ## Money management
 
+1. [Savings Goal](https://play.google.com/store/apps/details?id=com.play3rs.savingsgoal) - Android app for tracking savings goals, deposits, and withdrawals; offers optional paid features.
 1. [Mint](https://www.mint.com)
 1. [You Need a Budget YNAB](https://www.youneedabudget.com/)
 1. [Kivana](https://github.com/kivana-software/Kivana) - offline-first, open-source personal finance app
