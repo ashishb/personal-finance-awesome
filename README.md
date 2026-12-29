@@ -55,6 +55,8 @@
 1. [RetireStudio](https://retirestudio.app) - interactive retirement and FIRE simulator with Monte Carlo and historical crash stress testing, multi-country tax and geo-arbitrage modeling across 78 countries, portfolio risk analytics (VaR, Beta, correlation), and optional broker/crypto sync alongside manual entry
 1. [HighYieldSavingsAccount.co](https://highyieldsavingsaccount.co/) - free comparison of US high-yield savings accounts with APY rates, $0 minimum and joint account filters, FDIC coverage details, an interactive APY compound calculator, bank reviews, and head-to-head comparisons
 
+1. [FreeSoftis](https://freesoftis.com/tools/finance/) - free finance calculators (loans, mortgages, compound interest) that show their formula and a worked example, no sign-up
+
 ### Subscription management & Shopping
 
 1. [Just Cancel](https://www.justcancel.io) - Upload a bank statement; AI finds all subscriptions; get cancel links for 450+ services ($5 one-time)
