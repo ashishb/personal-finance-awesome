@@ -31,6 +31,7 @@
 1. [Kivana](https://github.com/kivana-software/Kivana) - offline-first, open-source personal finance app
 1. [BankBridge](https://bankbridge.money/?ref=personal-finance-awesome) - read-only access to your US bank, credit card, and investment accounts from Claude, Cursor, and other AI assistants that support MCP, to ask about spending, subscriptions, and cash flow; paid, $5/mo per connected bank
 1. [TallyCrisp](https://tallycrisp.com) - offline-first multi-ledger bookkeeping PWA (IndexedDB, bank CSV import, live-formula Excel exports, free business calculators/invoice generator) with optional OAuth 2.1 MCP voice logging for ChatGPT & Claude; 15-day zero-signup trial, $39 one-time buyout
+1. [WIMM (wimm.my)](https://wimm.my/) - multi-currency personal finance web app (50+ currencies, AI PDF/CSV/OFX bank statement import, read-only Bybit/Binance/OKX sync, hosted OAuth 2.1 MCP server) with no bank login required; $0 free plan (3 accounts, 20 uploads/mo, 1 exchange), 30-day no-card Pro trial, Pro $5.99/mo ($49.99/yr)
 
 ### Calculators
 
