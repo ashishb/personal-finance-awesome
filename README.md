@@ -63,6 +63,8 @@
    Prices stay in the browser, no sign-up
 1. [Sub-Bleed Scanner](https://zerobox.fastmesh.dev/app/sub-bleed-killer) - 100% browser-local zero-upload bank CSV scanner detecting recurring subscriptions and silent price hikes, with free MIT CLI ([Source](https://github.com/pjrpjr/sub-bleed-scanner-cli)) and optional $9 statutory cancellation letter kit.
 
+1. [Costperwear](https://github.com/scrapertweeter3-prog/costperwear) - open-source cost-per-wear calculator that prices clothing purchases across cost per wear including care costs; MIT, web version at [durablepicks.com](https://www.durablepicks.com)
+
 ### Portfolio tracking
 
 1. [Ghostfolio](https://ghostfol.io) - open source portfolio tracking software
