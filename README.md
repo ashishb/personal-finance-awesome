@@ -54,6 +54,8 @@
 1. [Abacvia](https://abacvia.com) - 29 free personal finance calculators (budgeting, debt payoff, snowball vs. avalanche, cash advance cost, compound interest, FIRE, LP optimizers, and tax-aware portfolio rebalancing), plus a local-first expense tracker and editable XLSX templates; every tool shows its formula, worked example, and official sources, no sign-up
 1. [RetireStudio](https://retirestudio.app) - interactive retirement and FIRE simulator with Monte Carlo and historical crash stress testing, multi-country tax and geo-arbitrage modeling across 78 countries, portfolio risk analytics (VaR, Beta, correlation), and optional broker/crypto sync alongside manual entry
 1. [HighYieldSavingsAccount.co](https://highyieldsavingsaccount.co/) - free comparison of US high-yield savings accounts with APY rates, $0 minimum and joint account filters, FDIC coverage details, an interactive APY compound calculator, bank reviews, and head-to-head comparisons
+1. [247Advance APR Calculator](https://247advance.net/apr-calculator) - free Regulation Z short-term loan APR and 1-year rollover EAR calculator with California DFPI check-face mode, 50-state cap lookup (including Rhode Island's Jan 1, 2027 36% cap), and federal Credit Union PAL II (28% max) comparison; open MIT reference script, no sign-up
+1. [Cash Advance America Tools](https://cash-advance-america.com/tools) - free consumer debt calculators comparing 18% vs. 36% installment APR cost, extra-payment payoff savings, debt-to-income (DTI) tiers, emergency savings runway, and Snowball vs. Avalanche schedules; open MIT reference script, no sign-up
 
 ### Subscription management & Shopping
 
