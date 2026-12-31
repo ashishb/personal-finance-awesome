@@ -31,6 +31,7 @@
 1. [Kivana](https://github.com/kivana-software/Kivana) - offline-first, open-source personal finance app
 1. [BankBridge](https://bankbridge.money/?ref=personal-finance-awesome) - read-only access to your US bank, credit card, and investment accounts from Claude, Cursor, and other AI assistants that support MCP, to ask about spending, subscriptions, and cash flow; paid, $5/mo per connected bank
 1. [TallyCrisp](https://tallycrisp.com) - offline-first multi-ledger bookkeeping PWA (IndexedDB, bank CSV import, live-formula Excel exports, free business calculators/invoice generator) with optional OAuth 2.1 MCP voice logging for ChatGPT & Claude; 15-day zero-signup trial, $39 one-time buyout
+1. [Otter Ledger](https://otter-books-app.apps.grok.bot) - Local-first ledger for freelancers paid in USDC/USDT that matches incoming payments on Base, Ethereum, Arbitrum, Optimism, Polygon and Solana against invoices and exports PDF, CSV and Excel records. Ledger data is stored locally in IndexedDB and not uploaded to our servers, while on-chain sync and fiat rate lookups connect to third-party RPC and price APIs. Free demo and 3 formal invoices; Pro lifetime 5.99 USDC on Base.
 
 ### Calculators
 
