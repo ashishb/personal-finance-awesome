@@ -74,6 +74,7 @@
 1. [AlphaSift](https://alphasift.zhulinsen.tech/) - open-source quantitative equity screener and public T+5/T+10/T+20 forward return tracking dashboard with zero-lookahead pattern validation ([source code](https://github.com/ZhuLinsen/alphasift)); no sign-up required
 1. ~~[SigFig](https://www.sigfig.com)~~
 1. ~~[Wikinvest](https://www.wikinvest.com)~~
+1. [Chrade](https://chrade.com/) - AI chat for trading research; ask about a US public company and get an answer cited to its SEC filings, with the passage behind each claim
 
 ## Learning
 
